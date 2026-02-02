@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfólio de Joaquim Marques - Desenvolvedor Front-end Júnior especializado em HTML, CSS, JavaScript e React">
+  <meta name="keywords" content="desenvolvedor, frontend, HTML, CSS, JavaScript, React, portfólio">
+  <meta name="author" content="Joaquim Marques">
+
+  <link rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    as="style">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" as="style">
+
+
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="tell.css">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+  <title>Dev.Joaquim</title>
+</head>
+
+<body>
+
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="header" role="banner">
+    <div class="container">
+      <nav class="nav" role="navigation" aria-label="Navegação principal">
+        <div class="nav-brand">
+          <span class="brand-text">Dev.Joaquim</span>
+        </div>
+
+        <ul class="nav-list">
+          <li><a href="#home" onclick="mudarSecao('home')" class="nav-link">Inicio</a></li>
+          <li><a href="#sobre" onclick="mudarSecao('sobre')" class="nav-link">Sobre</a></li>
+          <li><a href="#habilidades" onclick="mudarSecao('habilidades')" class="nav-link">Habilidades</a></li>
+          <li><a href="#projectos" onclick="mudarSecao('projectos')" class="nav-link">Projetos</a></li>
+          <li><a href="#contacto" onclick="mudarSecao('contacto')" class="nav-link">Contato</a></li>
+        </ul>
+
+        <button class="mobile-menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" role="main">
+    <section class="hero section active" id="home" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting" id="typed-text">Olá, Seja Bem-vindo!</p>
+          <h1 id="hero-title" class="hero-title">
+            Eu sou o <span class="highlight">Joaquim Marques</span>
+          </h1>
+          <p class="hero-description">
+            <span class="role">Desenvolvedor Front-end</span>, apaixonado por transformar ideias em realidade com
+            código!
+          </p>
+          <div class="hero-actions">
+            <a href="cv-joaquim-marques.pdf" class="btn btn-primary" aria-label="Baixar currículo" download>
+              <i class="fa-solid fa-download" aria-hidden="true"></i>
+              Baixar CV
+            </a>
+            <a href="#projectos" class="btn btn-secondary" onclick="mudarSecao('projectos')">
+              Ver Projetos
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="image-container">
+            <img src="imgans/IMG_4392.jpeg" alt="Foto de Joaquim Marques" class="profile-image">
+            <div class="image-decoration"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <section class="about section" id="sobre" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2 id="about-title" class="section-title">Sobre Mim</h2>
+
+            <div class="about-description">
+              <p>
+                Olá! Meu nome é <strong>Joaquim César Francisco Marques</strong>, tenho 19 anos e sou apaixonado por
+                <strong>resolver problemas</strong> através da tecnologia. Meu primeiro contato com programação foi em
+                2022, e desde então venho me dedicando intensamente ao desenvolvimento de soluções digitais.
+              </p>
+
+              <p>
+                Sou <strong>Desenvolvedor Front-end</strong> com experiência sólida em <strong>HTML</strong>,
+                <strong>CSS</strong>, <strong>JavaScript</strong>, <strong>React.js</strong> e <strong>React
+                  Native</strong>. Tenho conhecimento em <strong>MySQL</strong> e <strong>Python básico</strong>, além
+                de experiência em integrações com <strong>Supabase</strong> para desenvolvimento de aplicações modernas
+                e escaláveis.
+              </p>
+
+              <p>
+                Também atuo como <strong>designer gráfico</strong>, com mais de um ano de experiência atendendo
+                clientes, criando <strong>identidades visuais</strong> e <strong>interfaces modernas</strong> que aliam
+                estética e funcionalidade. Busco sempre entregar projetos profissionais, focados na melhor experiência
+                do usuário.
+              </p>
+
+              <p>
+                Nos meus momentos livres, pratico <strong>basquete</strong>, <strong>vôlei</strong> e sou
+                <strong>skatista</strong>, atividades que me ajudam a manter o foco, a disciplina e a criatividade. Sou
+                fascinado pelo universo do <strong>design</strong> e da <strong>tecnologia</strong>, e estou sempre em
+                busca de inovação e aprendizado contínuo.
+              </p>
+
+              <p>
+                Estou constantemente em busca de <strong>novos desafios</strong> e <strong>oportunidades</strong> para
+                crescer profissionalmente e criar <strong>experiências digitais impactantes</strong> com qualidade e
+                profissionalismo.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-image">
+            <div class="image-wrapper">
+              <img src="imgans/IMG_3834.jpg" alt="Foto de Joaquim Marques" class="about-photo">
+              <div class="image-overlay"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-------------------------------------------->
+
+    <section class="skills section" id="habilidades" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title" class="section-title">Habilidades</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card" data-skill="html">
+            <div class="skill-icon">
+              <i class="fa-brands fa-html5" aria-hidden="true"></i>
+            </div>
+            <div class="skill-content">
+              <h3>HTML5</h3>
+              <p>
+                Tenho conhecimento sólido em <strong>HTML5</strong>, conseguindo estruturar páginas web de forma
+                semântica e acessível.
+                Sei como utilizar corretamente as tags para otimizar o SEO e melhorar a experiência do usuário.
+                Também tenho experiência na organização do código para facilitar a manutenção e escalabilidade dos
+                projetos.
+              </p>
+              <div class="skill-experience">4 anos de experiência</div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="css">
+            <div class="skill-icon">
+              <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+            </div>
+            <div class="skill-content">
+              <h3>CSS3</h3>
+              <p>
+                Com <strong>CSS3</strong>, consigo criar estilos modernos e responsivos para diferentes dispositivos.
+                Sei trabalhar com <strong>Flexbox</strong> e <strong>Grid</strong> para layouts organizados, além de
+                aplicar animações e transições para melhorar a experiência do usuário.
+                Gosto de explorar novas formas de estilizar páginas, como criar efeitos visuais criativos e experimentar
+                diferentes abordagens para deixar o site mais interessante.
+              </p>
+              <div class="skill-experience">4 anos de experiência</div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="javascript">
+            <div class="skill-icon">
+              <i class="fa-brands fa-square-js" aria-hidden="true"></i>
+            </div>
+            <div class="skill-content">
+              <h3>JavaScript</h3>
+              <p>
+                Sei desenvolver interações dinâmicas com <strong>JavaScript</strong>, manipulando o DOM e criando
+                funcionalidades interativas.
+                Tenho experiência com <strong>eventos, requisições assíncronas (Fetch API, AJAX)</strong> e uso de
+                <strong>bibliotecas</strong> para melhorar a produtividade.
+                Também compreendo conceitos de <strong>ES6+</strong>, como arrow functions, destructuring e promises.
+              </p>
+              <div class="skill-experience">3 anos de experiência</div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="react">
+            <div class="skill-icon">
+              <i class="fa-brands fa-react" aria-hidden="true"></i>
+            </div>
+            <div class="skill-content">
+              <h3>React.js</h3>
+              <p>
+                Tenho conhecimento em <strong>React.js</strong>, utilizando <strong>componentes funcionais</strong> e
+                <strong>React Hooks</strong> para desenvolver aplicações interativas.
+                Sei trabalhar com <strong>estado (useState, useEffect)</strong>, roteamento com <strong>React
+                  Router</strong> e gerenciamento de estado com <strong>Context API</strong>.
+                Já criei projetos como um <strong>buscador de CEP</strong> e um <strong>e-commerce</strong>, aplicando
+                esses conceitos para construir interfaces modernas e performáticas.
+              </p>
+              <div class="skill-experience">2 anos de experiência</div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="python">
+            <div class="skill-icon">
+              <i class="fa-brands fa-python" aria-hidden="true"></i>
+            </div>
+            <div class="skill-content">
+              <h3>Python</h3>
+              <p>
+                Atualmente, estou aprendendo <strong>Python</strong> e já possuo uma boa compreensão da sintaxe e lógica
+                de programação.
+                Sei trabalhar com <strong>listas, dicionários e tuplas</strong> e já explorei bibliotecas como
+                <strong>Flet</strong> para desenvolvimento web.
+                Também tenho noções de <strong>Programação Orientada a Objetos (POO)</strong> e já utilizei
+                <strong>Tkinter</strong> para criação de interfaces gráficas.
+              </p>
+              <div class="skill-experience">7 meses de experiência</div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="mysql">
+            <div class="skill-icon">
+              <i class="fa-solid fa-database" aria-hidden="true"></i>
+            </div>
+            <div class="skill-content">
+              <h3>MySQL</h3>
+              <p>
+                No <strong>MySQL</strong>, sei criar e gerenciar <strong>bancos de dados relacionais</strong>.
+                Tenho experiência com <strong>CRUD (Create, Read, Update, Delete)</strong>, consultas SQL eficientes e
+                modelagem de banco de dados.
+                Também sei como integrar o banco com aplicações backend para armazenar e recuperar informações de forma
+                segura e otimizada.
+              </p>
+              <div class="skill-experience">1 mês de experiência</div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="react-native">
+            <div class="skill-icon">
+              <i class="fa-brands fa-react" aria-hidden="true"></i>
+            </div>
+            <div class="skill-content">
+              <h3>React Native</h3>
+              <p>
+                Com <strong>React Native</strong>, desenvolvo aplicações móveis multiplataforma usando JavaScript e
+                React.
+                Sei criar componentes nativos, gerenciar estado com hooks, integrar APIs e implementar navegação entre
+                telas.
+                Tenho experiência em desenvolvimento de apps para iOS e Android, utilizando bibliotecas como
+                <strong>Expo</strong> e <strong>React Navigation</strong>.
+              </p>
+              <div class="skill-experience">6 meses de experiência</div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="supabase">
+            <div class="skill-icon">
+              <i class="fa-solid fa-cloud" aria-hidden="true"></i>
+            </div>
+            <div class="skill-content">
+              <h3>Supabase</h3>
+              <p>
+                O <strong>Supabase</strong> é minha plataforma preferida para desenvolvimento full-stack, oferecendo
+                banco de dados PostgreSQL, autenticação e APIs em tempo real.
+                Sei implementar autenticação de usuários, criar tabelas e relacionamentos, fazer consultas SQL avançadas
+                e integrar com aplicações React e React Native.
+                Também utilizo recursos como <strong>Row Level Security (RLS)</strong> e <strong>Real-time
+                  subscriptions</strong>.
+              </p>
+              <div class="skill-experience">8 meses de experiência</div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="ui-ux">
+            <div class="skill-icon">
+              <i class="fa-solid fa-palette" aria-hidden="true"></i>
+            </div>
+            <div class="skill-content">
+              <h3>UI/UX Design</h3>
+              <p>
+                Como <strong>UI/UX Designer</strong>, crio experiências digitais intuitivas e visualmente atraentes.
+                Tenho experiência em <strong>design de interfaces</strong>, <strong>prototipação</strong>,
+                <strong>pesquisa de usuários</strong> e <strong>design thinking</strong>.
+                Utilizo ferramentas como <strong>Figma</strong> e <strong>Canva</strong>
+                para criar designs responsivos e acessíveis.
+              </p>
+              <div class="skill-experience">2 ano de experiência</div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="firebase">
+            <div class="skill-icon">
+              <i class="fa-solid fa-fire" aria-hidden="true"></i>
+            </div>
+            <div class="skill-content">
+              <h3>Firebase</h3>
+              <p>
+                Utilizo o <strong>Firebase</strong> para autenticação de usuários, banco de dados em tempo real
+                (Firestore).
+                É uma ferramenta essencial que agiliza o desenvolvimento de aplicações escaláveis, permitindo focar na
+                interface e na experiência do usuário.
+                Tenho experiência na integração com Reactjs e Com Js puro.
+              </p>
+              <div class="skill-experience">6 meses de experiência</div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="saas">
+            <div class="skill-icon">
+              <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+            </div>
+            <div class="skill-content">
+              <h3>Desenvolvimento de SaaS</h3>
+              <p>
+                Trabalho no desenvolvimento de <strong>Software as a Service (SaaS)</strong>, focando em escalabilidade,
+                multi-tenancy e integração de sistemas de pagamento.
+                Crio soluções que automatizam processos e oferecem valor contínuo aos usuários finais, utilizando as
+                melhores práticas de mercado para garantir alta disponibilidade e performance.
+              </p>
+              <div class="skill-experience">Conhecimento Intermediario</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section class="projects section" id="projectos" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" class="section-title">Projetos</h2>
+
+        <div class="projects-grid">
+          
+          <article class="project-card featured">
+            <div class="project-image">
+              <img src="imgans/rede.png" alt="Briolink - Rede Social Acadêmica"
+                loading="lazy">
+              <div class="project-overlay">
+                <a href="https://briolinke.vercel.app/" class="project-link" target="_blank" rel="noopener noreferrer"
+                  aria-label="Ver projeto Briolink">
+                  <i class="fa-solid fa-external-link-alt" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">
+                <a href="https://briolinke.vercel.app/" target="_blank" rel="noopener noreferrer">Briolink</a>
+              </h3>
+              <p class="project-description">
+                Uma rede social acadêmica focada em mostrar os projetos de alunos, permitindo que estudantes
+                compartilhem seus trabalhos, conectem-se com outros desenvolvedores e descubram projetos inspiradores da
+                comunidade acadêmica.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Supabase</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Forca do dev -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="imgans/Captura de ecrã 2025-11-06, às 20.44.26.png" alt="Forca do dev - Jogo da forca"
+                loading="lazy">
+              <div class="project-overlay">
+                <a href="https://devhangman.netlify.app" class="project-link" target="_blank" rel="noopener noreferrer"
+                  aria-label="Ver projeto Forca do dev">
+                  <i class="fa-solid fa-external-link-alt" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">
+                <a href="https://devhangman.netlify.app" target="_blank" rel="noopener noreferrer">Forca do dev</a>
+              </h3>
+              <p class="project-description">
+                Um jogo da forca interativo com perguntas sobre diversas linguagens de programação, ajudando iniciantes
+                a aprender conceitos de programação de forma divertida.
+                Atualmente está em perguntas de Portugol Studio, mas será expandido para outras linguagens.
+                Ele dispõe de um desafio de 5 tentativas para acertar a palavra certa.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- 3. Briocursos -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="imgans/Captura de ecrã 2026-02-02, às 23.35.54.png" alt="Briocursos - Plataforma de Cursos Online"
+                loading="lazy">
+              <div class="project-overlay">
+                <a href="https://briocursos.vercel.app" class="project-link" target="_blank" rel="noopener noreferrer"
+                  aria-label="Ver projeto Briocursos">
+                  <i class="fa-solid fa-external-link-alt" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">
+                <a href="https://briocursos.vercel.app" target="_blank" rel="noopener noreferrer">Briocursos</a>
+              </h3>
+              <p class="project-description">
+                Uma plataforma de cursos online focada em programação e diversas outras áreas, proporcionando um
+                ambiente de aprendizado dinâmico, interativo e acessível para estudantes de todos os níveis.
+              </p>
+              <div class="project-tech">
+              
+                <span class="tech-tag">Reactjs</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Firebase</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Pizzaria Hosting -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="imgans/Captura de ecrã 2025-09-14, às 14.06.16 2.png"
+                alt="Pizzaria Hosting - Sistema de pedidos" loading="lazy">
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="Ver projeto Pizzaria Hosting">
+                  <i class="fa-solid fa-external-link-alt" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">
+                <a href="#">Pizzaria Hosting</a>
+              </h3>
+              <p class="project-description">
+                Um sistema para gerenciamento de pedidos e personalização de pizzas em uma pizzaria online.
+                Muito versátil e intuitivo, tendo uma grande vantagem no requisito de entregas ao domicílio.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. BlocNotesy -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="imgans/Captura de ecrã 2025-09-14, às 13.56.24.png" alt="BlocNotesy - Aplicativo de anotações"
+                loading="lazy">
+              <div class="project-overlay">
+                <a href="https://blocnotesy.netlify.app" class="project-link" target="_blank" rel="noopener noreferrer"
+                  aria-label="Ver projeto BlocNotesy">
+                  <i class="fa-solid fa-external-link-alt" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">
+                <a href="https://blocnotesy.netlify.app" target="_blank" rel="noopener noreferrer">BlocNotesy</a>
+              </h3>
+              <p class="project-description">
+                Um aplicativo web para anotações rápidas, permitindo que os usuários salvem e organizem notas.
+                Foi o meu primeiro projeto complexo que recebeu muitos elogios de pessoas que enfrentavam o mesmo
+                problema de não poder ter um bloco de notas específico e interativo.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Express -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="imgans/Captura de ecrã 2025-09-14, às 16.36.19.png"
+                alt="Express - Sistema de gerenciamento de viagens" loading="lazy">
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="Ver projeto Express">
+                  <i class="fa-solid fa-external-link-alt" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">
+                <a href="#">Express</a>
+              </h3>
+              <p class="project-description">
+                Um sistema de gerenciamento de viagens que permite ao usuário controlar o saldo do seu cartão de viagem
+                de forma prática e segura, sem a necessidade de consultar diretamente na agência. Ideal para quem busca
+                autonomia e praticidade durante suas viagens.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+       
+          <article class="project-card hidden">
+
+            <div class="project-image">
+              <img src="imgans/images.jpeg" alt="E-Commerce - Loja virtual" loading="lazy">
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="Ver projeto E-Commerce">
+                  <i class="fa-solid fa-external-link-alt" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">
+                <a href="#">E-Commerce</a>
+              </h3>
+              <p class="project-description">
+                Em breve!
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">CSS3</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card hidden">
+            <div class="project-image">
+              <img src="imgans/images.jpeg" alt="Buscador de CEP" loading="lazy">
+              <div class="project-overlay">
+                <a href="#" class="project-link" aria-label="Ver projeto Buscador de CEP">
+                  <i class="fa-solid fa-external-link-alt" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">
+                <a href="#">Buscador de CEP</a>
+              </h3>
+              <p class="project-description">
+                Em breve!
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">React</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-actions">
+          <button id="toggleButton" class="btn btn-outline" aria-expanded="false">
+            <span class="button-text">Ver Mais Projetos</span>
+            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="contact section" id="contacto" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title" class="section-title">Contato</h2>
+
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Vamos trabalhar juntos!</h3>
+            <p>
+              Estou sempre aberto a novas oportunidades e projetos interessantes.
+              Se você tem uma ideia ou precisa de ajuda com desenvolvimento web, não hesite em entrar em contato!
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <div>
+                  <h4>E-mail</h4>
+                  <a href="mailto:nelsonmarquesj55@gmail.com">nelsonmarquesj55@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                <div>
+                  <h4>LinkedIn</h4>
+                  <a href="https://www.linkedin.com/in/joaquim-césar-francisco-marques-2b957a2a7" target="_blank"
+                    rel="noopener noreferrer">
+                    Joaquim Marques
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <div>
+                  <h4>GitHub</h4>
+                  <a href="https://github.com/JoquimMarques" target="_blank" rel="noopener noreferrer">
+                    @JoquimMarques
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" action="#" method="post" novalidate>
+            <div class="form-group">
+              <label for="name">Nome</label>
+              <input type="text" id="name" name="name" placeholder="Digite seu nome" required>
+              <div class="error-message" role="alert" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+              <div class="error-message" role="alert" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Mensagem</label>
+              <textarea id="message" name="message" rows="5" placeholder="Digite sua mensagem" required></textarea>
+              <div class="error-message" role="alert" aria-live="polite"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              Enviar Mensagem
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+
+
+
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 Joaquim César Francisco Marques. Todos os direitos reservados.</p>
+      <p>Desenvolvido com muito café <i class="fa-solid fa-mug-hot" aria-hidden="true"></i></p>
+    </div>
+    </div>
+
+  </footer>
+
+  <!-- Modern JavaScript -->
+  <script src="modern-portfolio.js"></script>
+  <script src="mobile-menu.js"></script>
+
+
+
+
+
+
+</body>
+
+</html>
